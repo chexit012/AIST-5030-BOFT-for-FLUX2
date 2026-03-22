@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE (do not publish local paths / deployment configs)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Training outputs & caches
+output/
+outputs/
+wandb/
+runs/
+*.pt
+*.pth
+*.safetensors
+checkpoint-*/
+training.log
+
+# HuggingFace / model caches (if cloned inside repo)
+flux2_dev/
+
+# OS
+.DS_Store
+Thumbs.db

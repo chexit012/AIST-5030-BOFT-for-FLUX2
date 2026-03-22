@@ -1,0 +1,12 @@
+diffusers
+accelerate>=0.31.0
+matplotlib>=3.7
+numpy
+torch
+torchvision
+transformers>=4.41.2
+ftfy
+tensorboard
+Jinja2
+peft>=0.11.1
+sentencepiece
